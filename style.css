@@ -57,10 +57,17 @@ h1 {
     flex-shrink: 0;
     width: 100px;
     height: 30px;
+    border-radius: 8px;
+    border: none;
 }
 
 .hero-text {
     padding: 32px;
+}
+
+.hero img {
+    border: 2px solid #F9FAF8;
+    border-radius: 16px;
 }
 
 
