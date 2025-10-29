@@ -1,4 +1,4 @@
-/**S {
+/** {
     border: 2px solid red;
 } */
 
@@ -11,6 +11,15 @@
 .footer,
 .header {
     background-color: #1F2937;
+}
+
+button {
+    color: #F9FAF8;
+}
+
+button,
+.action {
+    background-color: #3882F6;
 }
 
 /*     v HEADER v     */
@@ -71,16 +80,31 @@ h1 {
 }
 
 
+/*      v INFORMATION v     */
 
-
-button {
-    color: #F9FAF8;
+h2 {
+    display: flex;
+    justify-content: center;
 }
 
-button,
-.action {
-    background-color: #3882F6;
+.container {
+    display: flex;
+    margin: 16px;
+    flex-wrap: wrap;
+    justify-content: space-around;
 }
+
+.item {
+    text-align: center;
+    width: 300px;
+}
+
+.information img {
+    border-radius: 8px;
+}
+
+
+
 
 h2 {
     font-size: 36px;
