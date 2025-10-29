@@ -87,14 +87,14 @@ h2 {
     justify-content: center;
 }
 
-.container {
+.information .container {
     display: flex;
     margin: 16px;
     flex-wrap: wrap;
     justify-content: space-around;
 }
 
-.item {
+.information .item {
     text-align: center;
     width: 300px;
 }
@@ -103,6 +103,35 @@ h2 {
     border-radius: 8px;
 }
 
+
+
+/*      v  QUOTE  v     */
+
+.quote .item {
+    width: 900px;
+    font-style: italic;
+    margin-bottom: 0px;
+}
+
+.quote .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 900px;
+    padding: 78px;
+}
+
+.quote .credit {
+    margin-top: 0px;
+    font-weight: 500;
+    font-size: 24px;
+    align-self: end;
+}
+
+.quote {
+    display: flex;
+    justify-content: center;
+}
 
 
 
