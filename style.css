@@ -167,6 +167,14 @@ h2 {
     margin: 64px;
 }
 
-.action .container {
-}
 
+/*      v   FOOTER  v       */
+
+.footer {
+    color: #F9FAF8;
+    font-size: small;
+    justify-content: center;
+    display: flex;
+    align-items: end;
+    margin-bottom: 0px;
+}
